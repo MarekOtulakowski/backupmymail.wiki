@@ -14,9 +14,9 @@ setup-backupmymail-v1.3.1-beta.zip
 source-backupmymail_v1.3.1-beta.zip
 * source code for v.1.3.1
 
-setup-backupmymail-v1.3.2.0-beta1
+setup-backupmymail-v1.3.2.0-beta1.zip
 * setup for v.1.3.2.0 beta 1
 
-source_backupMyMail_v1.3.2.0_beta1
+source_backupMyMail_v1.3.2.0_beta1.zip
 * source for v.1.3.2.0
 * add autostart option (others tab) temporary for administrator users (program auto start if administrator user login)
