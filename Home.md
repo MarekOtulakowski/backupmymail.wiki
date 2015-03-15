@@ -63,11 +63,12 @@ tab others (settings in v.1.2.3.1]
 ![tab-others-v1.2.3.1.jpg](https://lh3.googleusercontent.com/-ln0XzN2tWY0/VQWRwcNGpxI/AAAAAAAAEk8/Kp3zEmFfkHE/w471-h362-no/tab-others-v1.2.3.1.jpg)
 
 icon tray
-tray-menu.jpg
 
-tooptip-terminate.jpg
+![tray-menu.jpg](https://lh3.googleusercontent.com/-5K3KpG2Yzf0/VQWRy0AMvuI/AAAAAAAAEko/fTs4sBMAUtU/w197-h97-no/tray-menu.jpg)
 
-tooptip-successful.jpg
+![tooptip-terminate.jpg](https://lh3.googleusercontent.com/-XV-dA0unRYM/VQWRyirUArI/AAAAAAAAEkg/oenelf0AFhI/w216-h102-no/tooptip-terminate.jpg)
+
+![tooptip-successful.jpg](https://lh5.googleusercontent.com/-yKUiFvkSW4o/VQWRyWpH_xI/AAAAAAAAEkY/bPUc9gDL3X0/w207-h98-no/tooptip-successful.jpg)
 
 example file settingsBackupMyMail.xml
 settingsBackupMyMail.txt_v1.2.2.jpg
