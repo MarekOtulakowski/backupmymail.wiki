@@ -73,12 +73,18 @@ icon tray
 example file settingsBackupMyMail.xml
 settingsBackupMyMail.txt_v1.2.2.jpg
 
+![tooptip-successful.jpg](https://lh6.googleusercontent.com/-_tCZeID5COE/VQWRu6cBjOI/AAAAAAAAElo/z02Da_ZzGqo/w853-h294-no/settings-file.jpg
+
 example file infoAboutMSOutlook.xml.
-infoAboutMSOutlook_v1.2.2.jpg
+
+![infoAboutMSOutlook_v1.2.2.jp](https://lh4.googleusercontent.com/-Xuku3Led2HY/VQWRt0keaVI/AAAAAAAAElo/-INUkNlsPzU/w778-h327-no/infoAboutMSOutlook_v1.2.2.jpg)
 
 example file logBackupMyMail.txt
-logBackupMyMail.txt_v1.2.2.jpg
+
+![logBackupMyMail.txt_v1.2.2.jpg](https://lh4.googleusercontent.com/-OzMDFIaAFcA/VQWRukzloSI/AAAAAAAAElo/AWvaqxkWWKo/w781-h415-no/logBackupMyMail.txt_v1.2.2.jpg)
 
 example file backupSettings.reg
-backupSettings.reg_v1.2.2.jpg
-Last edited Today at 2:17 PM by MarekOtulakowski, version 53
+
+![backupSettings.reg_v1.2.2.jpg](https://lh3.googleusercontent.com/-L_8UqBWI3rk/VQWRtdJuUMI/AAAAAAAAElo/PzVCn1LvFHM/w787-h418-no/backupSettings.reg_v1.2.2.jpg)
+
+Last edited Today at 2:17 PM by MarekOtulakowski, version 53 (on codeplex)
