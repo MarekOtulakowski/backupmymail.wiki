@@ -39,7 +39,6 @@ tab backup
 
 tab schedule
 ![tab-schedule-v1.2.2](https://lh4.googleusercontent.com/-DCESefo6eY4/VQWRx9Cqc7I/AAAAAAAAEks/VCynhg6htZE/w472-h364-no/tab-schedule-v1.2.2.jpg)
-tab-schedule-v1.2.2.jpg
 
 tab restore
 tab-restore-v1.2.2.jpg
