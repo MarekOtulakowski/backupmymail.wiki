@@ -43,7 +43,9 @@ tab schedule
 ![tab-schedule-v1.2.2](https://lh4.googleusercontent.com/-DCESefo6eY4/VQWRx9Cqc7I/AAAAAAAAEks/VCynhg6htZE/w472-h364-no/tab-schedule-v1.2.2.jpg)
 
 tab restore
-tab-restore-v1.2.2.jpg
+
+![tab-restore-v1.2.2.jpg](https://lh6.googleusercontent.com/-Z6zqfuFQktM/VQWRxTS-54I/AAAAAAAAEkw/c4fgcXfN2k8/w467-h366-no/tab-restore-v1.2.2.jpg)
+
 Restore procedure:
 //don't use MS Outlook during restore procedure (cannot overrite actual using file)
 1. Select path to *.reg file and push button "Restore MS Outlook registy"
