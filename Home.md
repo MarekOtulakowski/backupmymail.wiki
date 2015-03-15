@@ -35,7 +35,7 @@ If program running backup the icon is blue.
 View program
 v.1.2.2
 tab backup
-tab-backup-v1.2.2.jpg
+![tab-backup-v1.2.2](https://lh3.googleusercontent.com/dc6WRKLekuFGpE1cRNNoaCwCe4_r1fjK0E0Ox6tJbZk=w286-h222-p-no)
 
 tab schedule
 tab-schedule-v1.2.2.jpg
