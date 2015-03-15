@@ -72,7 +72,7 @@ icon tray
 
 example file settingsBackupMyMail.xml
 
-![settings-file.jpg](https://lh6.googleusercontent.com/-_tCZeID5COE/VQWRu6cBjOI/AAAAAAAAElo/z02Da_ZzGqo/w853-h294-no/settings-file.jpg);
+![settings-file.jpg](https://lh6.googleusercontent.com/-_tCZeID5COE/VQWRu6cBjOI/AAAAAAAAElo/z02Da_ZzGqo/w853-h294-no/settings-file.jpg)
 
 example file infoAboutMSOutlook.xml.
 
