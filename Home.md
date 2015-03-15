@@ -71,9 +71,8 @@ icon tray
 ![tooptip-successful.jpg](https://lh5.googleusercontent.com/-yKUiFvkSW4o/VQWRyWpH_xI/AAAAAAAAEkY/bPUc9gDL3X0/w207-h98-no/tooptip-successful.jpg)
 
 example file settingsBackupMyMail.xml
-settingsBackupMyMail.txt_v1.2.2.jpg
 
-![tooptip-successful.jpg](https://lh6.googleusercontent.com/-_tCZeID5COE/VQWRu6cBjOI/AAAAAAAAElo/z02Da_ZzGqo/w853-h294-no/settings-file.jpg
+![settings-file.jpg](https://lh6.googleusercontent.com/-_tCZeID5COE/VQWRu6cBjOI/AAAAAAAAElo/z02Da_ZzGqo/w853-h294-no/settings-file.jpg);
 
 example file infoAboutMSOutlook.xml.
 
