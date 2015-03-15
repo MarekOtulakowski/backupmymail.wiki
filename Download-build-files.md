@@ -1,0 +1,15 @@
+# Download builds
+[Download links for Build BackupMyMail](https://drive.google.com/folderview?id=0B2WJprZ5HBstWG5CbXpfUHJCNm8&usp=sharing)
+
+# About builds
+setup-backupmymail-v1.3.zip
+* Revised descriptions in English (thanks Bart)
+
+source_backupmymail_v1.3.zip
+* source code for v.1.3
+
+setup-backupmymail-v1.3.1-beta.zip
+* adding support for MS Outlook 2013 (only POP3 account) for IMAP account don't copy default store mail (*.ost file)
+
+source-backupmymail_v1.3.1-beta.zip
+* source code for v.1.3.1
