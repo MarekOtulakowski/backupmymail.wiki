@@ -60,7 +60,7 @@ disadvantage of this recovery is that the version of Outlook and a user name and
 WHEN PST IS RECEIVE MS OUTLOOK MUST BE DISABLE (LOCKED FILES)
 
 tab others (settings in v.1.2.3.1]
-tab-others-v1.2.3.1.jpg
+![tab-others-v1.2.3.1.jpg](https://lh3.googleusercontent.com/-ln0XzN2tWY0/VQWRwcNGpxI/AAAAAAAAEk8/Kp3zEmFfkHE/w471-h362-no/tab-others-v1.2.3.1.jpg)
 
 icon tray
 tray-menu.jpg
