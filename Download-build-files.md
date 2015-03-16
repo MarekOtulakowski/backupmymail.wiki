@@ -26,3 +26,8 @@ setup-backupmymail-v1.3.2.0_beta2.zip
 * fixed scheduler (part 1)
 * fixed close program after close window
 * add strong name application
+
+todo for 1.3.2.0 beta 3
+* edit schedule (changing minuts)
+* close program when windows is shutdown (actually user must program closed)
+* more testing
