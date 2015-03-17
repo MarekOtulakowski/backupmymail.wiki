@@ -59,8 +59,8 @@ b) Push button "Restore all pst (default + all archive) if you want restore all 
 disadvantage of this recovery is that the version of Outlook and a user name and file locations pst must be the same as when making copies.
 WHEN PST IS RECEIVE MS OUTLOOK MUST BE DISABLE (LOCKED FILES)
 
-tab others (settings in v.1.2.3.1]
-![tab-others-v1.2.3.1.jpg](https://lh3.googleusercontent.com/-ln0XzN2tWY0/VQWRwcNGpxI/AAAAAAAAEk8/Kp3zEmFfkHE/w471-h362-no/tab-others-v1.2.3.1.jpg)
+tab others (settings in v.1.3.2.0 beta 3]
+![tab-others-v1.2.3.1.jpg](https://lh6.googleusercontent.com/-Srp5wF8gcm4/VQhz_vC51uI/AAAAAAAAEmE/ZL9ZNQirXSo/w434-h356-no/tab-others-1.3.2.0-beta3.jpg)
 
 icon tray
 
