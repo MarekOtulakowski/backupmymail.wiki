@@ -6,9 +6,10 @@ bellow description only backupmymail (this project site)
 Backup My Mail is a simple GUI for hobocopy(c) program download from https://github.com/candera/hobocopy/downloads website
 This program copy all pst files from default Microsoft Outlook profile to backup folder (v.0.982 tested in Microsoft Outlook 2007 and Microsoft Outlook 2010)
 
-***Program dedicated for administrator user group users (highest rights)***
+***Program dedicated for administrators user group (highest rights)***
 
 In v.1.3.1 adding support for Microsoft Outlook 2013 (backup pst file only + backup key registy, different then eariel MS Outlook version)
+In v.1.3.2 adding autostart application option
 
 Attention:
 If you MS Outlook using pst archive files from other drive then system partition eg. ("D" yours hard disc partition) turn eariel shadow copy for this partition -> http://www.sevenforums.com/tutorials/330-system-protection-turn-off.html
