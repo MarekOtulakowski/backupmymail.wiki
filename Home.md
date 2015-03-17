@@ -11,6 +11,9 @@ This program copy all pst files from default Microsoft Outlook profile to backup
 In v.1.3.1 adding support for Microsoft Outlook 2013 (backup pst file only + backup key registy, different then eariel MS Outlook version)
 In v.1.3.2 adding autostart application option
 
+***About scheduler***
+***Actually schedule run at set time if user is logged. If schedule don't run at set time next schedule doen't run (for repeat set scheduler backup)**
+
 Attention:
 If you MS Outlook using pst archive files from other drive then system partition eg. ("D" yours hard disc partition) turn eariel shadow copy for this partition -> http://www.sevenforums.com/tutorials/330-system-protection-turn-off.html
 (solution for Windows 7)
