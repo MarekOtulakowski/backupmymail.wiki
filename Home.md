@@ -5,7 +5,7 @@ and backupmsoutlook can be run as a task scheduler in a standard windows schedul
 bellow description only backupmymail (this project site)
 Backup My Mail is a simple GUI for hobocopy(c) program download from https://github.com/candera/hobocopy/downloads website
 This program copy all pst files from default Microsoft Outlook profile to backup folder (v.0.982 tested in Microsoft Outlook 2007 and Microsoft Outlook 2010)
-*Program dedicated for administrator user group users (highest rights)*
+***Program dedicated for administrator user group users (highest rights)***
 In v.1.3.1 adding support for Microsoft Outlook 2013 (backup pst file only + backup key registy, different then eariel MS Outlook version)
 
 Attention:
