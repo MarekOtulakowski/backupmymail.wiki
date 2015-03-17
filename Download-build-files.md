@@ -1,6 +1,9 @@
 # Download builds
 [Download links for Build BackupMyMail](https://drive.google.com/folderview?id=0B2WJprZ5HBstWG5CbXpfUHJCNm8&usp=sharing)
 
+# Current release 1.3.2.0 beta 3
+file setup-backupmymail-v1.3.2.0_beta3.zip (download link above)
+
 # About builds
 setup-backupmymail-v1.3.zip
 * Revised descriptions in English (thanks Bart)
