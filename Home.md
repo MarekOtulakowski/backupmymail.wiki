@@ -12,10 +12,13 @@ In v.1.3.1 adding support for Microsoft Outlook 2013 (backup pst file only + bac
 In v.1.3.2 adding autostart application option
 
 ***About scheduler***
+
 BackupMyMail < 1.3.2.3
+
 Actually schedule run at set time if user is logged. If schedule don't run at set time next schedule doesn't run (for repeat set scheduler backup)
 
 BackupMyMail >= 1.3.2.3
+
 When program starting, automatic set next start backup. Required "Every run" (eg. 1,2,...,n hour, day, week) must be checked
 
 Attention:
