@@ -21,7 +21,8 @@ BackupMyMail >= 1.3.2.3
 
 When program starting, automatic set next start backup. Required "Every run" (eg. 1,2,...,n hour, day, week) must be checked
 
-Attention:
+***Attention***
+
 If you MS Outlook using pst archive files from other drive then system partition eg. ("D" yours hard disc partition) turn eariel shadow copy for this partition -> http://www.sevenforums.com/tutorials/330-system-protection-turn-off.html
 (solution for Windows 7)
 
