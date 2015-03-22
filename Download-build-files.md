@@ -1,8 +1,8 @@
 # Download builds
 [Download links for Build BackupMyMail](https://drive.google.com/folderview?id=0B2WJprZ5HBstWG5CbXpfUHJCNm8&usp=sharing)
 
-# Current release 1.3.2.0 beta 3
-file setup-backupmymail-v1.3.2.0_beta3.zip (download link above)
+# Current release 1.3.2.4
+file setup-backupmymail-v1.3.2.4.zip (download link above)
 
 # About builds
 setup-backupmymail-v1.3.zip
@@ -38,3 +38,10 @@ todo for 1.3.2.0 beta 3
 setup-backupmymail-v1.3.2.0_beta3.zip
 * add close program when windows is closing
 * remove unnecessary comments
+
+setup-backupmymail-v1.3.2.3.zip
+* click mouse on icon in taskbar activate window
+* automatic set scheduler if set "every" (for backups if does't run)
+
+setup-backupmymail-v1.3.2.4.zip
+* allow running one instance of program
