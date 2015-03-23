@@ -4,6 +4,10 @@
 # Current release 1.3.2.4
 file setup-backupmymail-v1.3.2.4.zip (download link above)
 
+and
+
+setup-backupmymail-v1.3.3.0.exe (tested sign certyficate files and installer)
+
 # About builds
 setup-backupmymail-v1.3.zip
 * Revised descriptions in English (thanks Bart)
