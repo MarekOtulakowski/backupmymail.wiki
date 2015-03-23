@@ -1,16 +1,8 @@
 # Download builds
 [Download links for Build BackupMyMail](https://drive.google.com/folderview?id=0B2WJprZ5HBstWG5CbXpfUHJCNm8&usp=sharing)
 
-# Current release 1.3.2.4
-file setup-backupmymail-v1.3.2.4.zip (download link above)
-
-and
-
-setup-backupmymail-v1.3.3.0.exe (tested sign certyficate files and installer)
-
-and
-
-setup-backupmymail-v1.3.3.0.exe (v.1.3.3.0 + optimization using vs 2013)
+# Current release 1.3.3.1
+setup-backupmymail-v1.3.3.0.exe (signing files using OpenSource certificate + optimization using vs 2013)
 
 # About builds
 setup-backupmymail-v1.3.zip
