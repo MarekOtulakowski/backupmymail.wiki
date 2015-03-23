@@ -46,3 +46,10 @@ setup-backupmymail-v1.3.2.3.zip
 
 setup-backupmymail-v1.3.2.4.zip
 * allow running one instance of program
+
+setup-backupmymail-v1.3.3.0.zip
+* small optimalize code
+* signing files using OpenSource certificate
+
+setup-backupmymail-v1.3.3.0.zip
+* signing files using OpenSource certificate + optimization using vs 2013
