@@ -8,6 +8,10 @@ and
 
 setup-backupmymail-v1.3.3.0.exe (tested sign certyficate files and installer)
 
+and
+
+setup-backupmymail-v1.3.3.0.exe (v.1.3.3.0 + optimization using vs 2013)
+
 # About builds
 setup-backupmymail-v1.3.zip
 * Revised descriptions in English (thanks Bart)
