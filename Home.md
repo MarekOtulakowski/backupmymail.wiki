@@ -54,18 +54,18 @@ tab restore
 
 ![tab-restore-v1.2.2.jpg](https://lh6.googleusercontent.com/-Z6zqfuFQktM/VQWRxTS-54I/AAAAAAAAEkw/c4fgcXfN2k8/w467-h366-no/tab-restore-v1.2.2.jpg)
 
-Restore procedure:
-//don't use MS Outlook during restore procedure (cannot overrite actual using file)
-1. Select path to *.reg file and push button "Restore MS Outlook registy"
+***Restore procedure:***
+* //don't use MS Outlook during restore procedure (cannot overrite actual using file)
+* 1. Select path to *.reg file and push button "Restore MS Outlook registy"
 (override actual setting in windows registry) - restore optional step
-2. Select path to *.xml file and push button "Read pst info"
+* 2. Select path to *.xml file and push button "Read pst info"
 (program read all path to orignal pst location and last backup) - restore require step
-3. Restore pst: - restore user choose step
-a) Push button "Restore only default pst" if you want restore only default pst file (actual mail)
-b) Push button "Restore all pst (default + all archive) if you want restore all pst file
-//if the pst files are not small, this procedure will take some time (look on label in left corner)
+* 3. Restore pst: - restore user choose step
+* a) Push button "Restore only default pst" if you want restore only default pst file (actual mail)
+* b) Push button "Restore all pst (default + all archive) if you want restore all pst file
+* //if the pst files are not small, this procedure will take some time (look on label in left corner)
 disadvantage of this recovery is that the version of Outlook and a user name and file locations pst must be the same as when making copies.
-WHEN PST IS RECEIVE MS OUTLOOK MUST BE DISABLE (LOCKED FILES)
+*WHEN PST IS RECEIVE MS OUTLOOK MUST BE DISABLE (LOCKED FILES)
 
 tab others (settings in v.1.3.2.0 beta 3]
 ![tab-others-v1.2.3.1.jpg](https://lh6.googleusercontent.com/-Srp5wF8gcm4/VQhz_vC51uI/AAAAAAAAEmE/ZL9ZNQirXSo/w434-h356-no/tab-others-1.3.2.0-beta3.jpg)
