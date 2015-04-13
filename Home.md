@@ -1,37 +1,28 @@
-console version of a similar application called https://github.com/MarekOtulakowski/backupmsoutlook/wiki/Download-build-files
-NEW - in v.1.3 backupmsoutlook program support MS Outlook 2013
-and backupmsoutlook can be run as a task scheduler in a standard windows scheduler (recommend program for backup in background, "set and forget" :) 
+Console version this application called backupmsoutlook
+* repository https://github.com/MarekOtulakowski/backupmsoutlook
+* can be run as service in a standard windows scheduler (recommend program for backup in background, "set and forget" :) 
 
-bellow description only backupmymail (this project site)
+***About project***
+Bellow description only backupmymail (this project site)
 Backup My Mail is a simple GUI for hobocopy(c) program download from https://github.com/candera/hobocopy/downloads website
-This program copy all pst files from default Microsoft Outlook profile to backup folder (v.0.982 tested in Microsoft Outlook 2007 and Microsoft Outlook 2010)
-
-***Program dedicated for administrators user group (highest rights)***
-
-In v.1.3.1 adding support for Microsoft Outlook 2013 (backup pst file only + backup key registy, different then eariel MS Outlook version)
-In v.1.3.2 adding autostart application option
+This program copy all pst files from default Microsoft Outlook profile to backup folder.
+Support MS Outlook 2007, 2010, 2013 
 
 ***About scheduler***
-
-BackupMyMail < 1.3.2.3
-
-Actually schedule run at set time if user is logged. If schedule don't run at set time next schedule doesn't run (for repeat set scheduler backup)
-
-BackupMyMail >= 1.3.2.3
-
-When program starting, automatic set next start backup. Required "Every run" (eg. 1,2,...,n hour, day, week) must be checked
+BackupMyMail >= v1.3.2.3
+When program starting, automatic set next start backup. Required "Every run" checked (eg. 1,2,...,n hour, day, week) must be checked
 
 ***Attention***
-
 If you MS Outlook using pst archive files from other drive then system partition eg. ("D" yours hard disc partition) turn eariel shadow copy for this partition -> http://www.sevenforums.com/tutorials/330-system-protection-turn-off.html
 (solution for Windows 7)
 
 If you MS Outlook using pst archive files from network share eg. (\\server\share\archive.pst) you must use "not use vss" option (checkbox on tab other) and MS Outlook must be disable when run it.
 
-Hobocopy(c) program allows copy files even when they are in use. This console application copy files from VSS (Volume Shadow Copy). 
+For option "Use vss shadow copy", program Hobocopy(c) allows copy pst files, even when they are in use. This console application copy files from VSS (Volume Shadow Copy). 
 Shadow copy created when program start... 
 Description http://www.howtogeek.com/howto/windows-vista/backupcopy-files-that-are-in-use-or-locked-in-windows/
 
+***Description backupmymail on other site, eariel version***
 Program description on this http://www.addictivetips.com/microsoft-office/schedule-backup-of-outlook-pst-file-with-backup-my-mail/ and http://www.cbsnews.com/8301-505143_162-28652631/back-up-your-outlook-pst-to-prevent-a-total-loss-of-email/?tag=bnetdomain
 other languages
 and here (German) on this http://www.golem.de/1110/86924.html
