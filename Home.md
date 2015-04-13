@@ -13,7 +13,7 @@ Console version this application called backupmsoutlook
 * When program starting, automatic set next start backup. Required "Every run" checked (eg. 1,2,...,n hour, day, week) must be checked
 
 ***Attention***
-*Program requred administration account for work.
+* Program requred administration account for work.
 * If you MS Outlook using pst archive files from other drive then system partition eg. ("D" yours hard disc partition) turn eariel shadow copy for this partition -> http://www.sevenforums.com/tutorials/330-system-protection-turn-off.html (solution for Windows 7)
 * If you MS Outlook using pst archive files from network share eg. (\\server\share\archive.pst) you must use "not use vss" option (checkbox on tab other) and MS Outlook must be disable when run it.
 * For option "Use vss shadow copy", program Hobocopy(c) allows copy pst files, even when they are in use. This console application copy files from VSS (Volume Shadow Copy). 
