@@ -15,9 +15,7 @@ Console version this application called backupmsoutlook
 ***Attention***
 *Program requred administration account for work.
 * If you MS Outlook using pst archive files from other drive then system partition eg. ("D" yours hard disc partition) turn eariel shadow copy for this partition -> http://www.sevenforums.com/tutorials/330-system-protection-turn-off.html (solution for Windows 7)
-
 * If you MS Outlook using pst archive files from network share eg. (\\server\share\archive.pst) you must use "not use vss" option (checkbox on tab other) and MS Outlook must be disable when run it.
-
 * For option "Use vss shadow copy", program Hobocopy(c) allows copy pst files, even when they are in use. This console application copy files from VSS (Volume Shadow Copy). 
 * Shadow copy created when program start... 
 * Description http://www.howtogeek.com/howto/windows-vista/backupcopy-files-that-are-in-use-or-locked-in-windows/
@@ -65,7 +63,7 @@ tab restore
 * b) Push button "Restore all pst (default + all archive) if you want restore all pst file
 * //if the pst files are not small, this procedure will take some time (look on label in left corner)
 disadvantage of this recovery is that the version of Outlook and a user name and file locations pst must be the same as when making copies.
-*WHEN PST IS RECEIVE MS OUTLOOK MUST BE DISABLE (LOCKED FILES)
+* WHEN PST IS RECEIVE MS OUTLOOK MUST BE DISABLE (LOCKED FILES)
 
 tab others (settings in v.1.3.2.0 beta 3]
 ![tab-others-v1.2.3.1.jpg](https://lh6.googleusercontent.com/-Srp5wF8gcm4/VQhz_vC51uI/AAAAAAAAEmE/ZL9ZNQirXSo/w434-h356-no/tab-others-1.3.2.0-beta3.jpg)
