@@ -3,42 +3,42 @@ Console version this application called backupmsoutlook
 * can be run as service in a standard windows scheduler (recommend program for backup in background, "set and forget" :) 
 
 ***About project***
-Bellow description only backupmymail (this project site)
-Backup My Mail is a simple GUI for hobocopy(c) program download from https://github.com/candera/hobocopy/downloads website
-This program copy all pst files from default Microsoft Outlook profile to backup folder.
-Support MS Outlook 2007, 2010, 2013 
+* Bellow description only backupmymail (this project site)
+* Backup My Mail is a simple GUI for hobocopy(c) program download from https://github.com/candera/hobocopy/downloads website
+* This program copy all pst files from default Microsoft Outlook profile to backup folder.
+* Support MS Outlook 2007, 2010, 2013 
 
 ***About scheduler***
-BackupMyMail >= v1.3.2.3
-When program starting, automatic set next start backup. Required "Every run" checked (eg. 1,2,...,n hour, day, week) must be checked
+* BackupMyMail >= v1.3.2.3 (below description)
+* When program starting, automatic set next start backup. Required "Every run" checked (eg. 1,2,...,n hour, day, week) must be checked
 
 ***Attention***
-Program requred administration account for work.
-If you MS Outlook using pst archive files from other drive then system partition eg. ("D" yours hard disc partition) turn eariel shadow copy for this partition -> http://www.sevenforums.com/tutorials/330-system-protection-turn-off.html
-(solution for Windows 7)
+*Program requred administration account for work.
+* If you MS Outlook using pst archive files from other drive then system partition eg. ("D" yours hard disc partition) turn eariel shadow copy for this partition -> http://www.sevenforums.com/tutorials/330-system-protection-turn-off.html (solution for Windows 7)
 
-If you MS Outlook using pst archive files from network share eg. (\\server\share\archive.pst) you must use "not use vss" option (checkbox on tab other) and MS Outlook must be disable when run it.
+* If you MS Outlook using pst archive files from network share eg. (\\server\share\archive.pst) you must use "not use vss" option (checkbox on tab other) and MS Outlook must be disable when run it.
 
-For option "Use vss shadow copy", program Hobocopy(c) allows copy pst files, even when they are in use. This console application copy files from VSS (Volume Shadow Copy). 
-Shadow copy created when program start... 
-Description http://www.howtogeek.com/howto/windows-vista/backupcopy-files-that-are-in-use-or-locked-in-windows/
+* For option "Use vss shadow copy", program Hobocopy(c) allows copy pst files, even when they are in use. This console application copy files from VSS (Volume Shadow Copy). 
+* Shadow copy created when program start... 
+* Description http://www.howtogeek.com/howto/windows-vista/backupcopy-files-that-are-in-use-or-locked-in-windows/
 
 ***Description backupmymail on other site, eariel version***
-Program description on this http://www.addictivetips.com/microsoft-office/schedule-backup-of-outlook-pst-file-with-backup-my-mail/ and http://www.cbsnews.com/8301-505143_162-28652631/back-up-your-outlook-pst-to-prevent-a-total-loss-of-email/?tag=bnetdomain
-other languages
-and here (German) on this http://www.golem.de/1110/86924.html
-and here (Portuguese) on this http://pplware.sapo.pt/windows/software/backup-my-mail-backups-periodicos-do-outlook/
-and here (Italian) on this http://www.geekissimo.com/2011/10/14/backup-my-mail-eseguire-backup-automatico-email-calendari-contatti-outlook/ and http://news.swzone.it/news/30575_Backup_automatico_di_Outlook_con_Backup_my_Mail.html
+* Program description on this http://www.addictivetips.com/microsoft-office/schedule-backup-of-outlook-pst-file-with-backup-my-mail/ 
+* http://www.cbsnews.com/8301-505143_162-28652631/back-up-your-outlook-pst-to-prevent-a-total-loss-of-email/?tag=bnetdomain
+* other languages
+* (German) on this http://www.golem.de/1110/86924.html
+* (Portuguese) on this http://pplware.sapo.pt/windows/software/backup-my-mail-backups-periodicos-do-outlook/
+* (Italian) on this http://www.geekissimo.com/2011/10/14/backup-my-mail-eseguire-backup-automatico-email-calendari-contatti-outlook/ 
+* http://news.swzone.it/news/30575_Backup_automatico_di_Outlook_con_Backup_my_Mail.html
 
-Path to log
-Default path to log file in Windows Vista/7 this C:\Users\USER-NAME\AppData\Local\logBackupMyMail.txt
+***Path to log***
+* Default path to log file in Windows Vista/7 this C:\Users\USER-NAME\AppData\Local\logBackupMyMail.txt
+* Windows XP this C:\Documents and Settings\<user name>\Local Settings\Application Data\logBackupMyMail.txt
 
-in Windows XP this C:\Documents and Settings\<user name>\Local Settings\Application Data\logBackupMyMail.txt
-
-Icon information
-If program don't set schedule then icon is orange.
-If program set schedule the icon is green.
-If program running backup the icon is blue.
+***Icon information***
+* If program don't set schedule then icon is orange.
+* If program set schedule the icon is green.
+* If program running backup the icon is blue.
 
 View program
 v.1.2.2
