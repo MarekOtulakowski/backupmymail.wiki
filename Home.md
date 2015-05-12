@@ -140,3 +140,12 @@ setup-backupmymail-v1.3.3.0.zip
 
 setup-backupmymail-v1.3.3.0.zip
 * signing files using OpenSource certificate + optimization using vs 2013
+
+setup-backupmymail-v1.3.3.2.exe
+* refactoring and optimize code + fix scheduler (every hours) - version 1.3.3.2
+
+setup-backupmymail-v1.3.3.3.exe
+* fixed schtask.exe when windows is closing (for configuration Windows + antywirus "Kaspersky Pure(R)")
+
+setup-backupmymail-v1.3.3.4.exe
+* fixed re run "backup now" action after click button "terminate backup"
